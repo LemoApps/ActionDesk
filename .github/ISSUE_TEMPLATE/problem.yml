@@ -1,0 +1,40 @@
+name: 使用问题 · Report a problem
+description: 连接、预览、拍摄或素材下载遇到问题 · Connection, preview, capture or downloads
+body:
+  - type: markdown
+    attributes:
+      value: |
+        这里是公开页面。不要上传原始日志、收款码、序列号、个人文件或设备名称。
+        Issues are public. Omit raw logs, QR codes, serial numbers, private files and device names.
+  - type: input
+    id: version
+    attributes:
+      label: ActionDesk 版本 / Version
+      placeholder: "4.4.0-beta.1"
+    validations:
+      required: true
+  - type: input
+    id: hardware
+    attributes:
+      label: Mac 芯片、macOS 版本、相机型号和固件 / Mac chip, OS, camera model and firmware
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: 功能 / Feature
+      options:
+        - 连接和配对 / Connection
+        - 画面和方向 / Monitoring
+        - 参数和拍摄 / Camera control
+        - 素材和下载 / Media
+        - 其他 / Other
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 操作步骤、预期结果和实际情况 / Steps, expected result and actual result
+      description: 如果是连接问题，请注明首次连接还是重连，以及最后看到的提示。For connection issues, include the last message and whether this was the first pairing.
+    validations:
+      required: true
