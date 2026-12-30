@@ -5,7 +5,8 @@
 [English](README.en.md) · [下载与版本记录](../../releases) · [使用与隐私](GUIDE.md) · [问题反馈](../../issues)
 
 > **公测版 v4.4.0-beta.1** · Apple 芯片 · macOS 14.4 及以上 · Action 5 Pro
-> 本版使用本地完整性签名，没有 Developer ID 发行签名，未经 Apple 公证。macOS 可能阻止启动。请先核对来源与校验值，保留系统安全保护。建议先用测试素材体验，并留好相机原片。
+>
+> **首次打开可能被 macOS 拦截。** 公测版仅作本地签名，尚未使用 Apple 发行证书（Developer ID）签名，也未办理 Apple 公证。 [查看核对文件和打开应用的步骤](#首次打开受阻怎么办)
 
 ![ActionDesk 的连接首页，右侧是拍摄控制，底部是监看工具](images/preview.png)
 
@@ -17,11 +18,25 @@
 
 需要 Apple 芯片的 Mac、macOS 14.4 或更新版本，以及一台 DJI Osmo Action 5 Pro。暂未验证其他机型。
 
-1. 前往本仓库的 **Releases**，在公测版本附件中选择 **ActionDesk-4.4.0-beta.1-arm64.dmg**。GitHub 自动生成的 Source code 压缩包只包含这份仓库资料。如未列出 DMG，说明安装包尚未发布。
-2. 打开镜像，将 ActionDesk 拖入“应用程序”，然后从该文件夹启动。播放器和相机控制组件随包提供。
+1. 在[公测下载页](https://github.com/LemoApps/ActionDesk/releases/tag/v4.4.0-beta.1)的 **Assets** 中下载 **ActionDesk-4.4.0-beta.1-arm64.dmg** 和 **SHA256.txt**。标为 Source code 的压缩包只包含说明和图片。
+2. [核对安装包](#首次打开受阻怎么办)后打开镜像，将 ActionDesk 拖入“应用程序”，再从那里启动。
 3. 打开相机，断开手机上的相机连接。点“连接相机”，核对名称后确认。按提示允许蓝牙与本地网络访问，首次配对可能需要在机身确认。
 
 连接期间 Mac 会切到相机热点，上网可能暂时中断。再次连接同一台设备只需点一次。换机时先断开，在“设置 → 我的相机 → 选择相机”保存新选择，再回预览页连接。
+
+## 首次打开受阻怎么办
+
+仅当提示 **无法验证开发者** 或 **Apple 无法检查 App 是否包含恶意软件** 时，才考虑以下操作。请先确认你信任发布者，并核对安装包。
+
+1. **核对下载。** 在[本项目的公测页](https://github.com/LemoApps/ActionDesk/releases/tag/v4.4.0-beta.1)下载 `ActionDesk-4.4.0-beta.1-arm64.dmg` 和 `SHA256.txt`。将两个文件保存在“下载”文件夹，保留原文件名。打开“终端”，运行 `cd ~/Downloads && shasum -a 256 -c SHA256.txt`。安装包文件名后显示 `OK` 表示文件与发布版本一致。此检查无法证明软件安全。
+2. **尝试打开。** 把 ActionDesk 拖入“应用程序”，从那里双击打开。若出现上述提示，点“完成”或“取消”，保留应用。
+3. **只允许 ActionDesk。** 在尝试打开后的一小时内，前往 **苹果菜单 → 系统设置 → 隐私与安全性**，向下找到“安全性”中的 ActionDesk，点 **仍要打开**。若先看到“打开”，点它后再确认。按系统提示验证身份。之后通常可以直接双击打开。
+
+**找不到按钮？** 从“应用程序”再启动一次，然后重新查看设置。公司或学校管理的 Mac 可能需要联系管理员。
+
+**若校验失败，或系统提示“已损坏”“将损坏你的电脑”或检测到恶意软件，请停止安装。** 不要关闭系统安全保护。可重新核对下载来源并[反馈问题](https://github.com/LemoApps/ActionDesk/issues)。
+
+[Apple 关于安全打开 App 的说明](https://support.apple.com/zh-cn/102445) · [按钮位置和有效时间](https://support.apple.com/zh-cn/guide/mac-help/mh40617/mac)
 
 ## 拍摄和导入
 

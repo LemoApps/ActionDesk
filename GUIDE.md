@@ -2,6 +2,8 @@
 
 [返回首页](README.md) · [English overview](README.en.md)
 
+[首次打开被拦截？](README.md#首次打开受阻怎么办) · [If macOS blocks the first launch](README.en.md#if-macos-blocks-the-first-launch)
+
 ## 语言 · Language
 
 点击左上角的 EN 或“中”切换语言。按 ⌘3 打开设置，选择“跟随系统”恢复自动切换。中文系统显示简体中文，其他系统显示英文。
