@@ -2,7 +2,7 @@
 
 **Frame a shot, control your DJI Osmo Action 5 Pro and copy footage to your Mac.**
 
-[简体中文](README.md) · [Releases](../../releases) · [Guide & privacy](GUIDE.md) · [Report a problem](../../issues)
+[简体中文](README.md) · [Releases](../../releases) · [Download folder](#where-downloads-are-saved) · [Guide & privacy](GUIDE.md) · [Report a problem](../../issues)
 
 > **Public beta v4.4.0-beta.1** · Apple silicon · macOS 14.4+ · Action 5 Pro
 >
@@ -54,6 +54,13 @@ Offline UI examples with simulated readings and transfer speeds.
 ![Download queue](images/downloads-en.png)
 
 </details>
+
+## Where downloads are saved
+
+Photos and videos from your camera go to **Movies → ActionDesk** (`~/Movies/ActionDesk`) by default. In Finder, press **⇧⌘G**, paste this path and press Return.
+
+- **Open the current folder** by clicking the folder icon at the bottom left of **Media**.
+- **Change the destination** after transfers finish by choosing **Media → Save to** and selecting a folder. ActionDesk remembers that folder for future downloads.
 
 ## Feedback
 

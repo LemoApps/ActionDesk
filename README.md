@@ -2,7 +2,7 @@
 
 **在 Mac 上取景、控制 DJI Osmo Action 5 Pro，再把素材保存到电脑。**
 
-[English](README.en.md) · [下载与版本记录](../../releases) · [使用与隐私](GUIDE.md) · [问题反馈](../../issues)
+[English](README.en.md) · [下载与版本记录](../../releases) · [素材保存位置](#素材保存位置) · [使用与隐私](GUIDE.md) · [问题反馈](../../issues)
 
 > **公测版 v4.4.0-beta.1** · Apple 芯片 · macOS 14.4 及以上 · Action 5 Pro
 >
@@ -59,6 +59,13 @@
 ![按视频类型筛选的素材下载队列](images/downloads.png)
 
 </details>
+
+## 素材保存位置
+
+从相机下载的照片和视频默认保存在 **影片 → ActionDesk**（`~/Movies/ActionDesk`）。在访达中按 **⇧⌘G**，粘贴这个路径并按回车即可打开。
+
+- **打开当前文件夹**　进入「素材」，点左下角的文件夹图标。
+- **更改保存位置**　等传输结束后，点「素材」→「保存位置」，选择新文件夹。ActionDesk 会记住你的选择，之后下载的素材都会保存到那里。
 
 ## 公测反馈
 
